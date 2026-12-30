@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics 5730: Computational Physics II</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background: #0078d7;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            background: #333;
+            color: white;
+            padding: 0.5rem;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: white;
+            padding: 1rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            display: flex;
+            gap: 1rem;
+        }
+        .content {
+            flex: 2;
+        }
+        .sidebar {
+            flex: 1;
+            text-align: center;
+        }
+        .sidebar img {
+            max-width: 100%;
+            height: auto;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        footer {
+            background: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        @media (max-width: 600px) {
+            body {
+                font-size: 14px;
+            }
+            nav a {
+                display: block;
+                margin: 0.5rem 0;
+            }
+            main {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Physics 5730: Computational Physics II</h1>
+        <p>Professor John Belz | Spring Semester 2026</p>
+    </header>
+    <nav>
+        <a href="information.pdf">Information and Syllabus</a>
+        <a href="http://www.physics.utah.edu/">Physics Home</a>
+        <a href="mailto:belz@physics.utah.edu">Contact Instructor</a>
+    </nav>
+    <main>
+      <section class="content">
+	
+            <section class="materials">
+                <h2>Supplemental Materials</h2>
+                <ul>
+                    <li><a href="https://phoenixnap.com/kb/linux-commands">Linux Command Line Tutorial</a></li>
+                    <li><a href="https://python.org/">Python Official Site</a></li>
+                    <li><a href="https://matplotlib.org/stable">Matplotlib Documentation</a></li>
+                    <li><a href="https://www.sympy.org/en/index.html">SymPy</a></li>
+		    <br>
+                </ul>
+            </section>
+	    
+            <section class="lectures">
+                <h2>Lectures and Labs</h2>
+                <ol>
+
+                  <li>January 06: Course Intro, SymPy <br>
+                      <a href="lab01/lecture01_slides.pdf">Lecture Slides</a> <br>
+		      <a href="lab01/sympy_tutorial.ipynb">SymPy Tutorial</a> <br>
+		      <a href="lab01/lab01.html">Lab 01</a> <br>
+		      <br>
+
+                  <li>January 08: Linear Algebra with SymPy <br>
+		      <a href="lab02/sympy_linalg_intro.ipynb">SymPy Linear Algebra Tutorial </a> <br>
+		      <a href="lab02/lecture02.pdf">Lecture Slides: Normal Modes of Oscillation</a> <br>
+		      <a href="lab02/lab02.html">Lab 02</a> <br>
+		      <br>
+
+                  <li>January 13: Fourier Series</li>
+		      <a href="lab03/lecture03_slides.pdf">Lecture Slides</a> <br>
+		      <a href="lab03/fseries.ipynb">fseries.ipynb</a> <br>
+		      <a href="lab03/surfaceplot.ipynb">surfaceplot.ipynb</a> <br>
+		      <a href="lab03/lab03.html">Lab 03</a> <br>
+		      <br>
+		     
+                  <li>January 15: Fourier Transforms</li>
+		      <a href="lab04/lecture04_slides.pdf">Lecture Slides</a> <br>
+		      <a href="lab04/1965_cooley_ams.pdf">Cooley and Tukey, AMS (1965)</a> <br>
+		      <a href="lab04/cosgen.py">cosgen.py</a> and <a href="lab04/call_fft.py">call_fft.py</a> <br>
+		      <a href="lab04/lab04.html">Lab 04</a> <br>
+                      <br>
+		      
+                  <li>January 20: Discrete Transforms, FFTs </li>
+		  <a href="lab05/lecture05_slides.pdf">Lecture Slides</a> <br>
+		   <a href="lab05/lab05.html">Lab 05</a> <br>
+		   <br>
+
+                  <li>January 22: Spectrograms </li>
+		  <a href="lab06/lecture06_slides.pdf">Lecture Slides</a> <br>
+		  <a href="lab06/simple_spectrogram.ipynb">simple_spectrogram.ipynb</a> <br>
+		   <a href="lab06/lab06.html">Lab 06</a> <br>
+		   <br>
+
+                  <li>January 27: Wavelet Analysis I </li>
+		   <a href="lab07/lecture07_slides.pdf">Lecture Slides</a> <br>
+		   <A HREF="lab07/Continuous_wavelet_transform.gif">Continuous Wavelet Transform (CWT) Animation</A> <br>
+		   <a href="lab07/lab07.html">Lab 07</a> <br>
+		   <br>
+
+                  <li>January 29: Wavelet Analysis II </li>
+		   <a href="lab08/lecture08_slides.pdf">Lecture Slides</a> <br>
+		   <A HREF="lab08/ricker_cwt.ipynb">ricker_cwt.ipynb</A> <br>
+		   <a href="lab08/lab08.html">Lab 08</a> <br>
+		   <br>
+
+                  <li>February 03: Interpolation </li>
+		   <A HREF="lab09/interpolate.ipynb">interpolate.ipynb</A> <br>
+		   <a href="lab09/lab09.html">Lab 09</a> <br>
+		   <br>
+
+                  <li>February 05: Finite Differencing </li>
+		   <A HREF="lab10/lecture10_notes.pdf">Lecture Notes</A> <br>
+		   <A HREF="lab10/finite.ipynb">finite.ipynb</A> <br>
+		   <a href="lab10/lab10.html">Lab 10</a> <br>
+		   <br>
+
+                  <li>February 10: Physics-Informed Neural Networks (PINNs) </li>
+		   <A HREF="lab11/lecture11_slides.pdf">Lecture Slides</A> <br>
+		   PHYS4730 Notebooks: <br>
+		   <ul>
+		   <li> <A HREF="lab11/neuron.ipynb">neuron.ipynb</A> <br>
+		   <li> <A HREF="lab11/neuron_fit.ipynb">neuron_fit.ipynb</A> <br>
+		   <li> <A HREF="lab11/neuronz.ipynb">neuronz.ipynb</A> <br>
+		   </ul>
+		   <A HREF="lab11/pinn_projectile.ipynb">pinn_projectile.ipynb</A> <br>
+		   <a href="lab11/lab11.html">Lab 11</a> <br>
+		   <br>
+
+                  <li>February 12: More PINNs </li>
+		   <A HREF="lab12/lecture12_slides.pdf">Lecture Slides</A> <br>
+		   <a href="lab12/lab12.html">Lab 12</a> <br>
+		   <br>
+
+                  <li>February 17: Numerical Integration </li>
+		   <A HREF="lab13/lecture13_slides.pdf">Lecture Slides</A> <br>
+		   <A HREF="lab13/int.ipynb">int.ipynb</A> <br>
+		   <a href="lab13/lab13.html">Lab 13</a> <br>
+		   <br>
+
+                  <li>February 19: Animations</li>
+		   <A HREF="lab14/lecture14_slides.odp">Lecture Slides</A> <A HREF="lab14/lecture14_slides.pdf">(pdf version)</A> <br>
+		   <A HREF="lab14/insitu3.py">insitu3.py</A> <br>
+		   <A HREF="lab14/collide.ipynb">collide.ipynb</A> <br>
+		   <a href="lab14/lab14.html">Lab 14</a> <br>
+		   <br>
+
+                   <li>February 24: ODEs I</li>
+		   <A HREF="lab15/lecture15_slides.odp">Lecture Slides</A> <A HREF="lab15/lecture15_slides.pdf">(pdf version)</A> <br>
+		   <A HREF="lab15/pendulum.ipynb">pendulum.ipynb</A> <br>
+		   <a href="lab15/lab15.html">Lab 15</a> <br>
+		   <br>	   
+
+                   <li>February 26: ODEs II </li>
+		   <A HREF="lab16/lecture16_slides.pdf">Lecture Slides</A> <br>
+		   <A HREF="lab16/stiff.ipynb">stiff.ipynb</A> <br>
+		   <a href="lab16/lab16.html">Lab 16</a> <br>
+		   <br>
+
+                   <li>March 3: Energy in Numerical Integration</li>
+		   <A HREF="lab17/lecture17_slides.pdf">Lecture Slides</A> <br>
+		   <a href="lab17/lab17.html">Lab 17</a> <br>
+		   <br>
+
+                   <li>March 5: Symplectic Integration</li>
+		   <A HREF="lab18/lecture18_slides.pdf">Lecture Slides</A> <br>
+		   <a href="lab18/lab18.html">Lab 18</a> <br>
+		   <br>
+
+                  <li>March 17: Final Project Assignment  <br>
+                                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Hyperbolic PDEs, Method of Lines </li>
+		   <A HREF="final_project/finalproj.pdf">Final Project</A> <br>
+		   <A HREF="lab19/lecture19_slides.pdf">Lecture Slides</A> <br>
+		   <a href="lab19/lab19.html">Lab 19</a> <br>
+
+		   <br>
+		   
+                  <li>March 19: Hyperbolic PDEs, Dissipation </li>
+		   <A HREF="lab20/lecture20_slides.pdf">Lecture Slides (pdf)</A> <br>
+		   <A HREF="lab20/lecture20_slides.odp">Lecture Slides (odp)</A> <br>
+		   <a href="lab20/lab20.html">Lab 20</a> <br>
+
+		   <br>
+
+		  <!--
+                   <li>March 24: CFL condition, HPDE's to higher order </li>
+		   <a href="lab21/lab21.html">Lab 21</a> <br>
+		   <br>
+                  -->
+
+                   <li>March 24: Methods for Elliptic Equations; Poisson in 1D</li>
+		   <A HREF="lab21/lecture21_notes.pdf">Lecture Notes</A> <br>
+		   <a href="lab21/lab21.html">Lab 21</a> <br>
+		   <A HREF="lab21/1dpoisson.ipynb">1dpoisson.ipynb</A> <br>
+		   <br>
+
+                   <li>March 26: Elliptic PDEs; Poisson's Equation in 2 Dimensions</li>
+		   <A HREF="lab22/lecture22_slides.pdf">Lecture Slides</A> <br>
+		   <a href="lab22/lab22.html">Lab 22</a> <br>
+		   <A HREF="lab22/2dpoisson.ipynb">2dpoisson.ipynb</A> <br>
+		   <br>
+
+                   <li>March 31: Parabolic Equations; The Heat Equation</li>
+		   <A HREF="lab23/lecture23_slides.pdf">Lecture Slides</A> <br>
+		   <a href="lab23/lab23.html">Lab 23</a> <br>
+		   <A HREF="lab23/heateqn.ipynb">heateqn.ipynb</A> <br>
+		   <br>
+
+                   <li>April 2: Introduction to Fourier Spectral Methods</li>
+		   <A HREF="lab24/lecture24_notes.pdf">Lecture Notes</A> <br>
+		   <a href="lab24/lab24.html">Lab 24</a> <br>
+		   <br>
+		   
+                   <li>April 7: Spectral Methods II: Nonlinear Equations</li>
+		   <A HREF="lab25/lecture25_slides.pdf">Lecture Slides</A> <br>
+		   <a href="lab25/lab25.html">Lab 25</a> <br>
+		   <br>
+
+                   <li>April 9: Spectral Methods III: Mixed Schemes </li>
+		   <A HREF="lab26/lecture26_slides.pdf">Lecture Slides</A> <br>
+		   <a href="lab26/lab26.html">Lab 26</a> <br>
+		   <br>
+
+                   <li>April 14: Relaxation Method </li>
+		   <A HREF="lab27/lecture27_slides.pdf">Lecture Slides</A> <br>
+		   <A HREF="lab27/relaxation_bvp.ipynb">relaxation_bvp.ipynb</A> <br>
+		   <A HREF="lab27/relax0.mp4">relax0.mp4</A> 
+		   <A HREF="lab27/relax1.mp4">relax1.mp4</A> <br>
+		   <a href="lab27/lab27.html">Lab 27</a> <br>
+		   <br>
+
+		  <!--  
+                   -->
+		  
+		   <br>
+
+                </ol>
+            </section>
+	    
+            <section class="homework">
+                <h2>Homework Assignments</h2>
+                <ol>
+
+                  <li> <a href="hw01/hw01.pdf">Homework 01</a> 
+		    <br> <br>
+		    
+                  <li> <a href="hw02/hw02.pdf">Homework 02</a> <br>
+		       <a href="hw02/GW150914_H.dat           ">GW150914_H.dat</a><br>
+		       <a href="hw02/GW150914_L.dat           ">GW150914_L.dat</a><br>
+		       <a href="hw02/2016_ligo_prl.pdf        ">B.P. Abbott et al., PRL <b>116</b> (2016)</a><br>
+		       <a href="hw02/1967_welch_ieee-audio.pdf">P.D. Welch, IEEE Trans. Audio <b>15</b> (1967) </a><br>
+		    <br>
+                  <li> <a href="hw03/hw03.pdf">Homework 03</a> <br>
+		    <br>
+                  <li> <a href="hw04/hw04.pdf">Homework 04</a> <br>
+		    <br>
+                  <li> <a href="hw05/hw05.pdf">Homework 05</a> <br>
+		    <br>
+                  <li> <a href="hw06/hw06.pdf">Homework 06</a> 
+		  <!--
+<font color="#ff0000"> Due 11:59 PM, 19 April 2026 </font><br><br>                  -->
+                </ol>
+            </section>
+	    
+            <section class="solutions">
+                <a href="solutions/solutions.html"><h2>Lab and Homework Solutions</h2></a>
+            </section>
+
+            <section class="final"> <h2> Final Project </h2>
+		<UL>
+    <LI> Proposal Due: 12 April 2026		  
+    <LI> <font color="#ff0000"> Project Due: 26 April 2026 </font></h2>		  
+    <LI> <A HREF="final_project/finalproj.pdf">Final Project Assignment</A> <br>
+               </UL>
+
+           </section>
+	    
+        </section>
+        <aside class="sidebar">
+            <img src="ising.gif">
+            <h3>2D Ising Model</h3>
+        </aside>
+    </main>
+    <footer>
+        <p>&copy; Physics 5730 at University of Utah</p>
+    </footer>
+</body>
+</html>
